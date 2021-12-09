@@ -13,9 +13,9 @@ Implementamos el Sistema CRUD:
 * Consultas Empleados (ID)
 > Por Inorden
 >
->  Preorden
+> Por Preorden
 >
->  Postorden
+> Por Postorden
 ***
 
 * Modificar un Trabajador
