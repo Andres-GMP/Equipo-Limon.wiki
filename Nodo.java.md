@@ -1,26 +1,26 @@
-##Métodos
+## Métodos
 
 ### Nodo();
 
-###Nodo(Trabajador valor);
+### Nodo(Trabajador valor);
 
-###Nodo(Nodo ramaIzqdo, Trabajador valor, Nodo ramaDcho);
+### Nodo(Nodo ramaIzqdo, Trabajador valor, Nodo ramaDcho);
 
-###insertar(Trabajador newData);
+### insertar(Trabajador newData);
 
-###Trabajador valorNodo();
+### Trabajador valorNodo();
 
-###Nodo subarbolIzqdo();
+### Nodo subarbolIzqdo();
 
-###Nodo subarbolDecho();
+### Nodo subarbolDecho();
 
-###nuevoValor(Trabajador valor);
+### nuevoValor(Trabajador valor);
 
-###ramaIzqdo(Nodo izq);
+### ramaIzqdo(Nodo izq);
 
-###ramaDcho(Nodo der);
+### ramaDcho(Nodo der);
 
-###Nodo clone();
+### Nodo clone();
 
 Este método crea un clon del Nodo, para evitar guardar las referencias que contiene cada uno de sus hijos, es usado para eliminar sin necesidad de eliminar todos los demás sub-árboles.
 
