@@ -3,7 +3,7 @@
 
 • Este proyecto usa las clases Trabajador 👷‍♂️ y Persona 👨 para llevar un control de los mismos, usamos la estructura de los arboles binarios para darle una mejor  maleabilidad a las inserciones y ordenamiento; esto se llevó acabo con las clases:
 >
-> ArbolBinario.java
+> [ArbolBinario.java](https://github.com/Andres-GMP/Equipo-Limon/wiki/ArbolBinario.java#arbolbinariojava)
 >
 > Nodo.java
 >
