@@ -5,11 +5,11 @@
 
 ### Main(String[] args);
 
-Método que contiene el diseño del menú que se despliega en la terminal.
+> - Método que contiene el diseño del menú que se despliega en la terminal.
 
 ### editar(int id);
 
-Método que despliega el menú de editar.
+> - Método que despliega el menú de editar.
 
 ### boolean respuesta();
 
