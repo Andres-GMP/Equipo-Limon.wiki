@@ -2,37 +2,43 @@
 
 # METODOS
 
-- Persona(String nombre, String apellidoPaterno, String apellidoMaterno, int edad, String genero)
+![Alt text](https://cdn.discordapp.com/attachments/880855919892791336/918390110360338482/BARRA.gif) 
 
-- Persona()
-•Inicializa las variables
+### Constructor
 
-String getNombre()
-•Retorna el nombre
+> - Persona(String nombre, String apellidoPaterno, String apellidoMaterno, int edad, String genero)
 
-setNombre(String nombre)
-•Asigna el nombre de la persona
+> - Persona()
+• (Inicializa las variables)
 
-String getApellidoPaterno()
-•Retorna el apellido paterno de la persona
+### Metodos Getter and Setter
 
-setApellidoPaterno(String apellidoPaterno) 
-•Asigna el apellido paterno
+> - String getNombre()
+• (Retorna el nombre)
 
-String getApellidoMaterno()
-•Retorna el apellido
+> - setNombre(String nombre)
+• (Asigna el nombre de la persona)
+
+> - String getApellidoPaterno()
+• (Retorna el apellido paterno de la persona)
+
+> - setApellidoPaterno(String apellidoPaterno) 
+• (Asigna el apellido paterno)
+
+> - String getApellidoMaterno()
+• (Retorna el apellido)
    
-setApellidoMaterno(String apellidoMaterno) 
-•Asigna el apellido materno
+> - setApellidoMaterno(String apellidoMaterno) 
+• (Asigna el apellido materno)
 
-int getEdad() 
-•Retorna la edad
+> - int getEdad() 
+• (Retorna la edad)
 
-setEdad(int edad)
-•asigna la edad
+> - setEdad(int edad)
+• (Asigna la edad)
 
-String getGenero() 
-• Retorna el genero
+> - String getGenero() 
+• (Retorna el genero)
 
-setGenero(String genero) 
-•asigna el genero
+> - setGenero(String genero) 
+• (Asigna el genero)
