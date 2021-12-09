@@ -11,25 +11,25 @@
 > - Constructor para inicializar data de Nodo y sus dos enlaces
 
 ### insertar(Trabajador newData);
-> - método para insertar un trabajador al árbol 
+> - Método para insertar un trabajador al árbol 
 
 ### Trabajador valorNodo();
-> - método que retorna el Trabajador que tiene el nodo como data
+> - Método que retorna el Trabajador que tiene el nodo como data
 
 ### Nodo subarbolIzqdo();
-> - método que retorna el subarbolIzqdo
+> - Método que retorna el subarbolIzqdo
 
 ### Nodo subarbolDecho();
-> - método que retorna el subarbolDecho
+> - Método que retorna el subarbolDecho
 
 ### nuevoValor(Trabajador valor);
-> - método que asigna el valor al Nodo
+> - Método que asigna el valor al Nodo
 
 ### ramaIzqdo(Nodo izq);
-> - método que asigna la rama izquierda
+> - Método que asigna la rama izquierda
 
 ### ramaDcho(Nodo der);
-> - método que asigna la rama derecha
+> - Método que asigna la rama derecha
 
 ### Nodo clone();
 
