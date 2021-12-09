@@ -29,4 +29,4 @@
 
 > - Crea un clon del nodo trabajador.
 
-![image](https://cdn.discordapp.com/attachments/880855919892791336/918559749577015296/unknown.png)
+![image](https://media3.giphy.com/media/63Q1xdUbPGAH6/giphy.gif?cid=ecf05e47j2wsuh8yg6sztws74awyyok27fljdy9uo40uxjqa&rid=giphy.gif&ct=g)
