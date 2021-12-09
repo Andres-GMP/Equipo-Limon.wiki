@@ -7,9 +7,9 @@
 >
 > [Nodo.java](https://github.com/Andres-GMP/Equipo-Limon/wiki/Nodo.java)
 >
-> [Persona.java] (https://github.com/Andres-GMP/Equipo-Limon/wiki/Persona.java)
+> [Persona.java](https://github.com/Andres-GMP/Equipo-Limon/wiki/Persona.java)
 >
-> [Trabajador.java] (https://github.com/Andres-GMP/Equipo-Limon/wiki/Trabajador.java)
+> [Trabajador.java](https://github.com/Andres-GMP/Equipo-Limon/wiki/Trabajador.java)
 >
 > Main.java
 >
