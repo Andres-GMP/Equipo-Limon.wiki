@@ -5,7 +5,7 @@
 >
 > [ArbolBinario.java](https://github.com/Andres-GMP/Equipo-Limon/wiki/ArbolBinario.java#arbolbinariojava)
 >
-> Nodo.java
+> [Nodo.java](https://github.com/Andres-GMP/Equipo-Limon/wiki/Nodo.java)
 >
 > Persona.java
 >
