@@ -1,6 +1,7 @@
 • Esta usa los elementos de las demás clases, invocando los métodos del paquete. Hace el control total, despliega un menú y a partir de ahí te da acceso a los métodos con una interfaz amigable para el usuario a través de la terminal. 
 
-## Métodos:
+## Métodos
+![ Alt text](https://cdn.discordapp.com/attachments/880855919892791336/918390110360338482/BARRA.gif) 
 
 ### Main(String[] args);
 
