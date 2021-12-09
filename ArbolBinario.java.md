@@ -66,6 +66,14 @@ Método que agrega objetos Trabajador a manera de Nodo al árbol
 
 Este método elimina un nodo del árbol y los hijos de este los reingresa dándole otra estructura al árbol.
 
+> De esta manera elimina un Nodo hoja
+
+![eliminar](https://user-images.githubusercontent.com/92224971/145425052-5d16fb6a-b718-42a8-ba53-478eda0c2a0a.gif)
+
+>De esta manera elimina un Nodo hijo con descendencia
+
+![eliminar](https://user-images.githubusercontent.com/92224971/145434610-6c22db3d-f02b-4f24-b7bc-515326972b78.gif)
+
 
 
 
