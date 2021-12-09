@@ -2,27 +2,27 @@
 ## Métodos
 ###  ArbolBinario();
 
-• Método constructor de la clase ArbolBinario
+> - Método constructor de la clase ArbolBinario
 
 ###  ArbolBinario(Nodo raiz);
 
-Método constructor de la clase ArbolBinario que recibe como parametro un objeto tipo Nodo (para más información de la clase nodo [**clic aqui**](preOrden(); ))
+> -  Método constructor de la clase ArbolBinario que recibe como parametro un objeto tipo Nodo (para más información de la clase nodo [**clic aqui**](preOrden(); ))
 
 ###  Nodo raizArbol();
 
-Método que retorna el nodo que el árbol tenga como raiz.
+> -  Método que retorna el nodo que el árbol tenga como raiz.
 
 ### esVacio();
 
-Método que retorna un booleano dependiendo si el árbol contiene o no nodos, midiendo desde el nodo raiz
+> - Método que retorna un booleano dependiendo si el árbol contiene o no nodos, midiendo desde el nodo raiz
 
 ### nuevoArbol(Nodo ramaIzdo, Trabajador valor, Nodo ramaDcho);
 
-Este método crea un nuevo subarbol con los valores necesarios para el Nodo.
+> - Este método crea un nuevo subarbol con los valores necesarios para el Nodo.
 
 ### inOrden();
 
-Método para mostrar los elementos en inOrden desde cualquier otra clase
+> - Método para mostrar los elementos en inOrden desde cualquier otra clase
 
 ### inOrden(Nodo r);
 
@@ -32,7 +32,7 @@ Método para mostrar los elementos de manera IRD
 
 ### preOrden(); 
 
-Método para mostrar los elementos en preOrden desde cualquier otra clase
+> - Método para mostrar los elementos en preOrden desde cualquier otra clase
 
 ### preOrden(Nodo r);
 
@@ -42,7 +42,7 @@ Método para mostrar los elementos de la manera RID
 
 ### postOrden();
 
-Método para mostrar los elementos en postOrden desde cualquier otra clase
+> - Método para mostrar los elementos en postOrden desde cualquier otra clase
 
 ### postOrden(Nodo r); 
 
@@ -52,15 +52,15 @@ Método para mostrar los elementos de la manera IDR
 
 ### Nodo busqueda(int datoBusqueda);
 
-Método para realizar una busqueda a través de los nodos hasta encontrar el nodo correcto, retornará su información a manera de Nodo.
+> - Método para realizar una busqueda a través de los nodos hasta encontrar el nodo correcto, retornará su información a manera de Nodo.
 
 ### modificar(int datoBusqueda, Trabajador empleado);
 
-Este método realiza una busqueda a través del id del trabajador e intercambia el Trabajador que se encuentra en ese Nodo por el antes ingresado.
+> - Este método realiza una busqueda a través del id del trabajador e intercambia el Trabajador que se encuentra en ese Nodo por el antes ingresado.
 
 ### agregarNodo(Trabajador newData)
 
-Método que agrega objetos Trabajador a manera de Nodo al árbol
+> - Método que agrega objetos Trabajador a manera de Nodo al árbol
 
 ### Nodo eliminarNodo(int datoEliminar);
 
