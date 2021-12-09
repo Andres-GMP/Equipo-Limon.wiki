@@ -1,12 +1,24 @@
-Welcome to the Equipo-Limon wiki!
+# WIKI - LIMÓN
+
+
+• Este proyecto usa las clases Trabajador 👷‍♂️ y Persona 👨 para llevar un control de los mismos, usamos la estructura de los arboles binarios para darle una mejor  maleabilidad a las inserciones y ordenamiento; esto se llevó acabo con las clases:
+>
+> ArbolBinario.java
+>
+> Nodo.java
+>
+> Persona.java
+>
+> Trabajador.java
+>
+> Persona.java
+>
+Nota: usamos la clase **Trabajadores.java** para llevar el control de la interfaz a través de la terminal 
 
 ![ Alt text](https://cdn.discordapp.com/attachments/880855919892791336/918390110360338482/BARRA.gif) 
 
+ ![image](https://user-images.githubusercontent.com/92224971/145356753-dd4d7878-3dde-4104-bc60-3f503fcc769d.png)
 
-• Este proyecto usa las clases Trabajador 👷‍♂️ y Persona 👨 para llevar un control de los mismos, usamos la estructura de los arboles binarios para darle una mejor  maleabilidad a las inserciones y ordenamiento; esto se llevó acabo con las clases ""
+ •Estas carpetas las puedes clonar desde el repositorio en el que te encuentras para.
 
-  
-  • En este documento se encuentra un método **trabajdoresPrueba** este es para crear el siguiente árbol:
-  ![image](https://user-images.githubusercontent.com/92224971/145333534-a2dbed5f-3bfb-4966-9f72-a49c5aef1733.png)
-
-  Este árbol lo usamos para testear el proyecto. Te puede servir de apoyo si no deseas crear el propio, en dado caso que 
+![ Alt text](https://cdn.discordapp.com/attachments/880855919892791336/918390110360338482/BARRA.gif) 
