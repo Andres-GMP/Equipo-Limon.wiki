@@ -12,15 +12,15 @@ Implementamos el Sistema CRUD:
 - - - - - - - - - - 
 * Consultas Empleados (ID)
 > Por Inorden
-
+>
 >  Preorden
-
+>
 >  Postorden
 ***
 
 * Modificar un Trabajador
 > Modificar todos los campos 
-
+>
 > Modificar un campo en concreto
 - - - - - - - - 
 
