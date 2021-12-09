@@ -6,7 +6,7 @@
 
 ### Trabajador()
 
-### Metodos Getter and Setter()
+### Metodos Getter and Setter
 > - int getId()
 
 > - setId(int id)
