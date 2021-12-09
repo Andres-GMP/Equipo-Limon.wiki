@@ -1,5 +1,6 @@
 - Representa que trabajador es una persona heredando los atributos
 ## Métodos
+![Alt text](https://cdn.discordapp.com/attachments/880855919892791336/918390110360338482/BARRA.gif) 
 
 ### Trabajador (String nombre, String apellidoPaterno, String apellidoMaterno, int edad, String genero, int id, double sueldo, String puesto)
 
