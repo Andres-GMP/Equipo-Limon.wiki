@@ -22,7 +22,7 @@
 
 ### Nodo clone();
 
-Este método crea un clon del Nodo, para evitar guardar las referencias que contiene cada uno de sus hijos, es usado para eliminar sin necesidad de eliminar todos los demás sub-árboles.
+Este método crea un clon del Nodo, para evitar guardar las referencias que contiene cada uno de sus hijos, es usado para eliminar sin necesidad de eliminar todos los demás sub-árboles (revise el apartado [eliminarNodo();](aqui) ).
 
   ![image](https://user-images.githubusercontent.com/92224971/145391337-1b538f4f-bc49-4dd1-967f-b2e07c29f2af.png)
 
