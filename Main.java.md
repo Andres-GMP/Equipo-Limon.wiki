@@ -14,3 +14,5 @@ Método que despliega el menú de editar.
 ### boolean respuesta();
 
 ### trabajdoresPrueba();
+
+ ![image](https://user-images.githubusercontent.com/92224971/145462591-26bb3394-618f-49b0-9319-afe23ebea80f.png)
