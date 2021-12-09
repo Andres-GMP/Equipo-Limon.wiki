@@ -1,0 +1,20 @@
+Este programa contiene un sistema de registro de trabajadores (se ha reciclado la clase Persona y Trabajador elaboradas en clase).
+
+CRUD se refiere a los procesos: Create (crear), Read (leer), Update (actualizar) y Delete (eliminar). Estas son las operaciones básicas que realiza un usuario en cualquier sistema.
+
+Implementamos el Sistema CRUD: 
+
+
+* Dar de Alta a un Trabajador
+* Dar de Baja a un Trabajador
+* Consultas Empleados (ID)
+> Por Inorden
+> , Preorden
+> , Postorden
+***
+
+* Modificar un Trabajador
+> Modificar todos los campos 
+> , Modificar un campo en concreto
+
+El propósito de realizar cada una de estas operaciones es almacenar, organizar y categorizar datos. Pero también se comprometen a corregir errores en el procesamiento de la información.
