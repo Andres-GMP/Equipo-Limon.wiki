@@ -26,8 +26,6 @@
 
 > - Método para poder mostrar la Información del trabajador.
 
-![Alt text](https://cdn.discordapp.com/attachments/880855919892791336/918589630645932082/unknown.png)
-
 ### Trabajador clone()
 
 > - Crea un clon del nodo trabajador.
