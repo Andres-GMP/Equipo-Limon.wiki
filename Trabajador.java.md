@@ -20,8 +20,8 @@
 
 ### String toString()
 
-Método para poder mostrar la Información del trabajador.
+> - Método para poder mostrar la Información del trabajador.
 
 ### Trabajador clone()
 
-Crea un clon del nodo trabajador.
+> - Crea un clon del nodo trabajador.
