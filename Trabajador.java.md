@@ -2,9 +2,11 @@
 ## Métodos
 ![Alt text](https://cdn.discordapp.com/attachments/880855919892791336/918390110360338482/BARRA.gif) 
 
-### Trabajador (String nombre, String apellidoPaterno, String apellidoMaterno, int edad, String genero, int id, double sueldo, String puesto)
+### Constructor
 
-### Trabajador()
+> -Trabajador (String nombre, String apellidoPaterno, String apellidoMaterno, int edad, String genero, int id, double sueldo, String puesto)
+
+> -Trabajador()
 
 ### Metodos Getter and Setter
 > - int getId()
