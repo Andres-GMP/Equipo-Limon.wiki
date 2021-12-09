@@ -4,9 +4,9 @@
 
 ### Constructor
 
-> -Trabajador (String nombre, String apellidoPaterno, String apellidoMaterno, int edad, String genero, int id, double sueldo, String puesto)
+> - Trabajador (String nombre, String apellidoPaterno, String apellidoMaterno, int edad, String genero, int id, double sueldo, String puesto)
 
-> -Trabajador()
+> - Trabajador()
 
 ### Metodos Getter and Setter
 > - int getId()
