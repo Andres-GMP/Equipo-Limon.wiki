@@ -1,6 +1,6 @@
 Welcome to the Equipo-Limon wiki!
 
-![ Alt text](https://cdn.discordapp.com/attachments/880855919892791336/918390110360338482/BARRA.gif) ![ Alt text](https://cdn.discordapp.com/attachments/880855919892791336/918390110360338482/BARRA.gif)
+![ Alt text](https://cdn.discordapp.com/attachments/880855919892791336/918390110360338482/BARRA.gif) 
 
 
 • Este proyecto usa las clases Trabajador 👷‍♂️ y Persona 👨 para llevar un control de los mismos, usamos la estructura de los arboles binarios para darle una mejor  maleabilidad a las inserciones y ordenamiento; esto se llevó acabo con las clases ""
