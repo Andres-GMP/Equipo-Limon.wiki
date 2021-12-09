@@ -11,7 +11,7 @@
 >
 > [Trabajador.java](https://github.com/Andres-GMP/Equipo-Limon/wiki/Trabajador.java)
 >
-> Main.java
+> [Main.java](https://github.com/Andres-GMP/Equipo-Limon/wiki/Main.java)
 >
 Nota: usamos la clase **Trabajadores.java** para llevar el control de la interfaz a través de la terminal 
 
