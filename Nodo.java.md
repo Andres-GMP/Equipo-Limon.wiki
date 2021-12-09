@@ -2,24 +2,34 @@
 ![Alt text](https://cdn.discordapp.com/attachments/880855919892791336/918390110360338482/BARRA.gif) 
 
 ### Nodo();
+> - Constructor vacío de Nodo
 
 ### Nodo(Trabajador valor);
+> - Constructor para inicializar data de Nodo
 
 ### Nodo(Nodo ramaIzqdo, Trabajador valor, Nodo ramaDcho);
+> - Constructor para inicializar data de Nodo y sus dos enlaces
 
 ### insertar(Trabajador newData);
+> - método para insertar un trabajador al árbol 
 
 ### Trabajador valorNodo();
+> - método que retorna el Trabajador que tiene el nodo como data
 
 ### Nodo subarbolIzqdo();
+> - método que retorna el subarbolIzqdo
 
 ### Nodo subarbolDecho();
+> - método que retorna el subarbolDecho
 
 ### nuevoValor(Trabajador valor);
+> - método que asigna el valor al Nodo
 
 ### ramaIzqdo(Nodo izq);
+> - método que asigna la rama izquierda
 
 ### ramaDcho(Nodo der);
+> - método que asigna la rama derecha
 
 ### Nodo clone();
 
