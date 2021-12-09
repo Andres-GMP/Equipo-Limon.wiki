@@ -6,17 +6,18 @@
 
 ### Trabajador()
 
-### int getId()
+### Metodos Getter and Setter()
+> - int getId()
 
-### setId(int id)
+> - setId(int id)
 
-### double getSueldo()
+> - double getSueldo()
 
-### setSueldo(double sueldo)
+> - setSueldo(double sueldo)
 
-### String getPuesto()
+> - String getPuesto()
 
-### setPuesto(String puesto)
+> - setPuesto(String puesto)
 
 ### String toString()
 
