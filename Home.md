@@ -19,6 +19,6 @@ Nota: usamos la clase **Trabajadores.java** para llevar el control de la interfa
 
  ![image](https://cdn.discordapp.com/attachments/880855919892791336/918559749577015296/unknown.png)
 
- •Estas carpetas las puedes clonar desde el repositorio en el que te encuentras para.
+ •Estas carpetas las puedes clonar desde el repositorio en el que te encuentras.
 
 ![ Alt text](https://cdn.discordapp.com/attachments/880855919892791336/918390110360338482/BARRA.gif) 
