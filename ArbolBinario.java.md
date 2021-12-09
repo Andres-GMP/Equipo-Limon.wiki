@@ -2,7 +2,7 @@
 ## Métodos
 ###  ArbolBinario();
 
-Método constructor de la clase ArbolBinario
+• Método constructor de la clase ArbolBinario
 
 ###  ArbolBinario(Nodo raiz);
 
@@ -22,23 +22,50 @@ Este método crea un nuevo subarbol con los valores necesarios para el Nodo.
 
 ### inOrden();
 
-Método para mostrar los elementos en inOrden
+Método para mostrar los elementos en inOrden desde cualquier otra clase
 
 ### inOrden(Nodo r);
 
-Método para mostrar
+Método para mostrar los elementos de manera IRD
+
+![gif](https://1.bp.blogspot.com/-3eyb_lG39c8/XdR4g-VJZuI/AAAAAAAABBA/VZMYfELL-jo2pHtwCnYn4fKClG6TPOuOQCNcBGAsYHQ/s1600/3gwffq.gif)
 
 ### preOrden(); 
 
+Método para mostrar los elementos en preOrden desde cualquier otra clase
+
 ### preOrden(Nodo r);
+
+Método para mostrar los elementos de la manera RID
+
+![gif](https://1.bp.blogspot.com/-bBst3bI1r3I/XdR4g79hjuI/AAAAAAAABA8/TRxj7ejsekUFKC7OfsX4kgTIgXDbZIVUwCNcBGAsYHQ/s1600/3gwfc5.gif)
 
 ### postOrden();
 
+Método para mostrar los elementos en postOrden desde cualquier otra clase
+
 ### postOrden(Nodo r); 
 
-### busqueda(int datoBusqueda);
+Método para mostrar los elementos de la manera IDR
 
-### modificar()
+![gif ](https://1.bp.blogspot.com/-fH5ZPD0wnhY/XdR4qIbToJI/AAAAAAAABBE/qqj4mQJ23HM0irqCnfUJhsNxO6kn-PQ5QCNcBGAsYHQ/s1600/3gwfkm.gif)
+
+### Nodo busqueda(int datoBusqueda);
+
+Método para realizar una busqueda a través de los nodos hasta encontrar el nodo correcto, retornará su información a manera de Nodo.
+
+### modificar(int datoBusqueda, Trabajador empleado);
+
+Este método realiza una busqueda a través del id del trabajador e intercambia el Trabajador que se encuentra en ese Nodo por el antes ingresado.
+
+### agregarNodo(Trabajador newData)
+
+Método que agrega objetos Trabajador a manera de Nodo al árbol
+
+### Nodo eliminarNodo(int datoEliminar);
+
+Este método elimina un nodo del árbol y los hijos de este los reingresa dándole otra estructura al árbol.
+
 
 
 
