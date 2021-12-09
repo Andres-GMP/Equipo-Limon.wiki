@@ -12,13 +12,16 @@ Implementamos el Sistema CRUD:
 - - - - - - - - - - 
 * Consultas Empleados (ID)
 > Por Inorden
-> , Preorden
-> , Postorden
+
+>  Preorden
+
+>  Postorden
 ***
 
 * Modificar un Trabajador
 > Modificar todos los campos 
-> , Modificar un campo en concreto
+
+> Modificar un campo en concreto
 - - - - - - - - 
 
 El propósito de realizar cada una de estas operaciones es almacenar, organizar y categorizar datos. Pero también se comprometen a corregir errores en el procesamiento de la información.
