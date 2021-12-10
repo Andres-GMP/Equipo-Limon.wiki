@@ -6,7 +6,7 @@
 
 ###  ArbolBinario(Nodo raiz);
 
-> -  Método constructor de la clase ArbolBinario que recibe como parametro un objeto tipo Nodo (para más información de la clase nodo [**clic aqui**](preOrden(); ))
+> -  Método constructor de la clase ArbolBinario que recibe como parametro un objeto tipo Nodo (para más información de la clase nodo [**clic aqui**](https://github.com/Andres-GMP/Equipo-Limon/wiki/Nodo.java))
 
 ###  Nodo raizArbol();
 
