@@ -1,6 +1,6 @@
-•En esta clase tenemos las variables principales para los datos de una Persona
+•En esta clase tenemos los atributos principales para para los datos de una Persona, al construir otras clases que también representen a una persona se realiza una herencia de estos atributos.
 
-# METODOS
+# Metodos
 
 ![Alt text](https://cdn.discordapp.com/attachments/880855919892791336/918390110360338482/BARRA.gif) 
 
